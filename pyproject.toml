@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "factor-decoupler"
+version = "1.2.0"
+description = "Factor Decoupler - 时间序列解耦模块"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.21",
+    "pandas>=1.3",
+    "scipy>=1.7",
+]
+
+[project.optional-dependencies]
+hp = ["statsmodels>=0.13"]
+dev = ["pytest>=7.0", "statsmodels>=0.13"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["Factor_Decoupler*"]
